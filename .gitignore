@@ -1,0 +1,37 @@
+.venv/
+venv/
+__pycache__/
+node_modules/
+# Virtual env
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/
+datasets/
+*.csv
+*.xlsx
+
+# ML Models
+models/
+*.pth
+*.pt
+*.bin
+*.h5
+
+# HuggingFace
+checkpoints/
+.cache/
+
+# VSCode
+.vscode/
+
+# Env
+.env
